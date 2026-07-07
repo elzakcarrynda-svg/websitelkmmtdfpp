@@ -278,42 +278,42 @@ document.querySelector('#app').innerHTML = `
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/first-gathering.JPG" alt="First Gathering">
+                <img src="/images/firstgathering.JPG" alt="First Gathering">
             </div>
             <div class="jejak-label">First Gathering</div>
         </div>
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/pembekalan-materi.JPG" alt="Pembekalan Materi">
+                <img src="/images/pembekalanmateri.JPG" alt="Pembekalan Materi">
             </div>
             <div class="jejak-label">Pembekalan Materi</div>
         </div>
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/social-project.JPG" alt="Social Project">
+                <img src="/images/socialproject.JPG" alt="Social Project">
             </div>
             <div class="jejak-label">Social Project</div>
         </div>
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/analisis-sosial.JPG" alt="Analisis Sosial">
+                <img src="/images/analisissosial.JPG" alt="Analisis Sosial">
             </div>
             <div class="jejak-label">Analisis Sosial</div>
         </div>
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/uji-publik.JPG" alt="Uji Publik">
+                <img src="/images/ujipublik.JPG" alt="Uji Publik">
             </div>
             <div class="jejak-label">Uji Publik</div>
         </div>
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/capacity-building.jpg" alt="Capacity Building Class">
+                <img src="/images/capacitybuilding.jpg" alt="Capacity Building Class">
             </div>
             <div class="jejak-label">Capacity Building Class</div>
         </div>
