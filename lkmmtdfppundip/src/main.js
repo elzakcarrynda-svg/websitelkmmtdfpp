@@ -278,35 +278,35 @@ document.querySelector('#app').innerHTML = `
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/first-gathering.jpg" alt="First Gathering">
+                <img src="/images/first-gathering.JPG" alt="First Gathering">
             </div>
             <div class="jejak-label">First Gathering</div>
         </div>
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/pembekalan-materi.jpg" alt="Pembekalan Materi">
+                <img src="/images/pembekalan-materi.JPG" alt="Pembekalan Materi">
             </div>
             <div class="jejak-label">Pembekalan Materi</div>
         </div>
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/social-project.jpg" alt="Social Project">
+                <img src="/images/social-project.JPG" alt="Social Project">
             </div>
             <div class="jejak-label">Social Project</div>
         </div>
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/analisis-sosial.jpg" alt="Analisis Sosial">
+                <img src="/images/analisis-sosial.JPG" alt="Analisis Sosial">
             </div>
             <div class="jejak-label">Analisis Sosial</div>
         </div>
 
         <div class="jejak-card fade-up">
             <div class="jejak-img">
-                <img src="/images/uji-publik.jpg" alt="Uji Publik">
+                <img src="/images/uji-publik.JPG" alt="Uji Publik">
             </div>
             <div class="jejak-label">Uji Publik</div>
         </div>
